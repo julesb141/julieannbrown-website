@@ -1,5 +1,14 @@
 [
   {
+    "id": "g1729617800006",
+    "title": "Jesse",
+    "src": "/images/paintings/Jesse.jpeg",
+    "featured": false,
+    "categories": [
+      "Creatures"
+    ]
+  },
+  {
     "id": "g1729612800006",
     "title": "Ted",
     "src": "/images/paintings/Ted.jpeg",
